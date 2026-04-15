@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "rule_id": "DU001",
+      "rule_type": "duration",
+      "description": "磷酸奥司他韦胶囊单疗程不超过5天",
+      "severity": "medium",
+      "effective_date": "2024-01-01",
+      "remark": "常规流感治疗疗程",
+      "drug_codes": ["NV0001", "NV0002"],
+      "max_days": 5,
+      "cumulative": false,
+      "require_approval": true,
+      "approval_dept": "感染科",
+      "reason": "临床试验证实5天疗程疗效最佳，超疗程使用无额外获益"
+    },
+    {
+      "rule_id": "DU002",
+      "rule_type": "duration",
+      "description": "镇痛药连续使用不超过7天需审批",
+      "severity": "high",
+      "effective_date": "2024-01-01",
+      "remark": "阿片类镇痛药使用限制",
+      "drug_codes": ["XN0001", "XN0002", "XN0003"],
+      "max_days": 7,
+      "cumulative": false,
+      "require_approval": true,
+      "approval_dept": "疼痛科",
+      "reason": "防止成瘾性和药物滥用"
+    }
+  ]
+}

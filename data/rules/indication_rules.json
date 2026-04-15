@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "rule_id": "IC001",
+      "rule_type": "indication",
+      "description": "奥司他韦仅限甲型或乙型流感确诊患者使用",
+      "severity": "high",
+      "effective_date": "2024-01-01",
+      "remark": "需有病原学检查阳性结果",
+      "drug_codes": ["NV0001", "NV0002"],
+      "allowed_diagnosis_codes": ["J09.000", "J09.100", "J09.200", "J10.000", "J10.100", "J10.200", "J11.000", "J11.100"],
+      "required_test_results": ["流感病毒抗原检测阳性", "流感病毒核酸检测阳性"],
+      "reason": "奥司他韦为神经氨酸酶抑制剂，仅对流感病毒有效"
+    },
+    {
+      "rule_id": "IC002",
+      "rule_type": "indication",
+      "description": "碳青霉烯类抗生素仅限敏感菌感染且需病原学检查支持",
+      "severity": "critical",
+      "effective_date": "2024-01-01",
+      "remark": "高级别抗生素使用限制",
+      "drug_codes": ["AM0100", "AM0101", "AM0102"],
+      "allowed_diagnosis_codes": ["A41.000", "A41.100", "A41.200", "A41.300", "A41.400", "A41.500", "A41.800", "A41.900"],
+      "required_test_results": ["细菌培养阳性", "药敏试验结果"],
+      "reason": "碳青霉烯类为特殊使用级抗菌药物，需严格掌握适应症"
+    },
+    {
+      "rule_id": "IC003",
+      "rule_type": "indication",
+      "description": "替诺福韦仅限慢性乙型肝炎患者使用",
+      "severity": "high",
+      "effective_date": "2024-01-01",
+      "remark": "需HBV DNA阳性支持",
+      "drug_codes": ["HC0001", "HC0002"],
+      "allowed_diagnosis_codes": ["B18.100", "B18.101", "B18.102"],
+      "required_test_results": ["HBV DNA阳性", "HBsAg阳性超过6个月"],
+      "reason": "替诺福韦为抗乙肝病毒药物，不得用于其他病毒感染"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "rule_id": "QL001",
+      "rule_type": "quantity_limit",
+      "description": "磷酸奥司他韦胶囊每次处方不超过10粒",
+      "severity": "medium",
+      "effective_date": "2024-01-01",
+      "remark": "单次处方量限制",
+      "drug_codes": ["NV0001", "NV0002"],
+      "max_quantity_per_time": 10.0,
+      "max_quantity_total": null,
+      "quantity_unit": "粒",
+      "period_days": 7,
+      "reason": "5天疗程，每天2次，每次1粒"
+    },
+    {
+      "rule_id": "QL002",
+      "rule_type": "quantity_limit",
+      "description": "盐酸二甲双胍片每月累计不超过60片",
+      "severity": "low",
+      "effective_date": "2024-01-01",
+      "remark": "糖尿病患者月度处方量限制",
+      "drug_codes": ["HX0001", "HX0002"],
+      "max_quantity_per_time": 60.0,
+      "max_quantity_total": 60.0,
+      "quantity_unit": "片",
+      "period_days": 30,
+      "reason": "常规剂量30片/月，超出需复查评估"
+    }
+  ]
+}

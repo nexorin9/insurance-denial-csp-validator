@@ -1,0 +1,37 @@
+{
+  "rules": [
+    {
+      "rule_id": "ME001",
+      "rule_type": "mutual_exclusion",
+      "description": "重组人血小板生成素注射液与血栓性血小板减少性紫癜诊断互斥",
+      "severity": "high",
+      "effective_date": "2024-01-01",
+      "remark": "根据医保药品目录限制条件",
+      "drug_codes": ["HB0001", "HB0002"],
+      "diagnosis_codes": ["D69.300", "D69.301"],
+      "reason": "药品说明书明确禁忌与血栓性血小板减少性紫癜同时使用"
+    },
+    {
+      "rule_id": "ME002",
+      "rule_type": "mutual_exclusion",
+      "description": "利福平类药物与活动性结核诊断在未确认前互斥",
+      "severity": "medium",
+      "effective_date": "2024-01-01",
+      "remark": "需排除活动性结核后方可使用",
+      "drug_codes": ["AM0001", "AM0002", "AM0003"],
+      "diagnosis_codes": ["A15.0", "A15.1", "A15.2", "A15.3", "A16.0", "A16.1", "A16.2"],
+      "reason": "利福平为抗结核一线用药，活动性结核患者使用可能延误治疗"
+    },
+    {
+      "rule_id": "ME003",
+      "rule_type": "mutual_exclusion",
+      "description": "青霉素类抗生素与青霉素过敏史患者互斥",
+      "severity": "critical",
+      "effective_date": "2024-01-01",
+      "remark": "严重过敏反应风险",
+      "drug_codes": ["AJ0001", "AJ0002", "AJ0003", "AJ0004", "AJ0005"],
+      "diagnosis_codes": ["Z88.000", "Z88.001", "Z88.002"],
+      "reason": "青霉素过敏为绝对禁忌，可能导致过敏性休克"
+    }
+  ]
+}

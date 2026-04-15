@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "rule_id": "DS001",
+      "rule_type": "dosage",
+      "description": "注射用头孢呋辛钠单次剂量不超过3g",
+      "severity": "high",
+      "effective_date": "2024-01-01",
+      "remark": "成人常规剂量限制",
+      "drug_codes": ["AM0200", "AM0201"],
+      "max_dosage_per_time": 3.0,
+      "dosage_unit": "g",
+      "reason": "超出剂量可能增加肾毒性风险"
+    },
+    {
+      "rule_id": "DS002",
+      "rule_type": "dosage",
+      "description": "阿司匹林肠溶片单次剂量不超过100mg",
+      "severity": "medium",
+      "effective_date": "2024-01-01",
+      "remark": "心脑血管疾病预防剂量",
+      "drug_codes": ["XN0100", "XN0101"],
+      "max_dosage_per_time": 100.0,
+      "dosage_unit": "mg",
+      "reason": "抗血小板治疗常规剂量为100mg/日"
+    }
+  ]
+}
